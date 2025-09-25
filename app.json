@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "SOFTBOX",
+    "slug": "SOFTBOX",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo softbox.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo softbox.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo softbox.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
